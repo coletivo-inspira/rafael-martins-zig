@@ -4,5 +4,5 @@ import tailwindcss from '@tailwindcss/vite';
 
 export default defineConfig({
   plugins: [react(), tailwindcss()],
-  base: '/',
+  base: './', // relativo: funciona no GitHub Pages (/rafael-martins-zig/) e em domínio próprio
 });
