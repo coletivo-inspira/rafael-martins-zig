@@ -1,4 +1,4 @@
-# Landing page — Rafael Martins | Soluções Zig para produtores de eventos
+# Landing page — Rafael Dias | Soluções Zig para produtores de eventos
 
 Página única para captar produtores de eventos interessados nos sistemas da Zig
 (**Zig Tickets** – venda de ingressos, e **ZigPay** – consumo/cashless).

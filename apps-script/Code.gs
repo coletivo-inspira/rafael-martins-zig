@@ -2,7 +2,7 @@
  * Recebe os leads da landing page, grava na planilha e avisa por e-mail.
  * Como instalar: veja a seção "Formulário -> Google Planilhas" no README.md
  */
-const EMAIL_AVISO = 'SEU-EMAIL@gmail.com'; // quem recebe o aviso de novo lead
+const EMAIL_AVISO = 'rafael.dias@zig.fun'; // quem recebe o aviso de novo lead
 const ABA = 'Leads';
 
 const COLUNAS = ['data', 'nome', 'email', 'telefone', 'interesse', 'cidade', 'uf',
