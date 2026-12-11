@@ -5,7 +5,8 @@ const PERGUNTAS = [
   { p: 'Para que tipo de evento a Zig serve?', r: 'Festas, shows, festivais, rodeios, formaturas, eventos corporativos e esportivos, do pequeno ao grande. A operação é montada de acordo com o público e a estrutura do seu evento.' },
   { p: 'Posso contratar só a venda de ingressos ou só o consumo?', r: 'Pode. Os sistemas funcionam separados, mas a maior vantagem aparece quando você usa os dois juntos e acompanha tudo em um só painel.' },
   { p: 'E se a internet cair no dia do evento?', r: 'A solução de consumo pós-paga funciona 100% offline, então o bar continua vendendo normalmente mesmo sem sinal.' },
-  { p: 'Quais formas de pagamento o público pode usar?', r: 'Pulseira ou cartão cashless, ficha impressa ou digital, carteira digital, app, maquininha e totem de autoatendimento, em modelo pré ou pós-pago.' },
+  { p: 'Quais formas de pagamento o público pode usar?', r: 'Crédito, débito e Pix, com adquirência integrada. O público compra na maquininha com ficha impressa, no totem de autoatendimento ou direto pelo aplicativo Zig, lendo o QR Code.' },
+  { p: 'Quantas maquininhas vou precisar?', r: 'Depende do público, da duração e do tipo de evento. Me conta como é o seu evento pelo formulário que eu dimensiono a operação com você.' },
   { p: 'Quanto custa?', r: 'Depende do formato e do tamanho do evento. Preencha o formulário que eu monto uma proposta para a sua realidade.' },
 ];
 

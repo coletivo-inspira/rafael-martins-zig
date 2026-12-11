@@ -2,6 +2,8 @@ import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import Solutions from './components/Solutions';
 import Benefits from './components/Benefits';
+import Clients from './components/Clients';
+import PaymentOptions from './components/PaymentOptions';
 import HowItWorks from './components/HowItWorks';
 import LeadForm from './components/LeadForm';
 import FAQ from './components/FAQ';
@@ -16,7 +18,9 @@ function App() {
       <Navbar />
       <main>
         <Hero />
+        <Clients />
         <Solutions />
+        <PaymentOptions />
         <Benefits />
         <HowItWorks />
         <LeadForm />

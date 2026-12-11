@@ -3,10 +3,10 @@ import { ArrowRight, Ticket, Wifi, WifiOff, CreditCard, QrCode } from 'lucide-re
 import { trackEvent } from '../lib/analytics';
 
 const stats = [
-  { valor: '+10 mil', label: 'eventos realizados' },
+  { valor: '+13 mil', label: 'eventos realizados' },
+  { valor: '+3 mi', label: 'ingressos vendidos' },
   { valor: '+271 mi', label: 'transações' },
-  { valor: '+10 anos', label: 'no entretenimento' },
-  { valor: '4 países', label: 'usam a tecnologia' },
+  { valor: '+600 mil', label: 'usuários do app Zig' },
 ];
 
 const Hero = () => (
@@ -87,7 +87,7 @@ const Hero = () => (
           </div>
         ))}
       </div>
-      <p className="mt-3 text-xs text-white/40">Números divulgados pela Zig em zig.fun.</p>
+      <p className="mt-3 text-xs text-white/40">+10 anos de mercado, +600 funcionários e operação em 4 países.</p>
     </div>
   </section>
 );

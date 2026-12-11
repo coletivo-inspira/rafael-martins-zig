@@ -5,6 +5,7 @@ import { FaWhatsapp } from 'react-icons/fa';
 import { APPS_SCRIPT_URL, SITE } from '../config';
 import { trackLead, trackEvent } from '../lib/analytics';
 import { getOrigem } from '../lib/utm';
+import fotoRafael from '../assets/rafael-dias.webp';
 
 const UFS = ['AC','AL','AP','AM','BA','CE','DF','ES','GO','MA','MT','MS','MG','PA','PB','PR','PE','PI','RJ','RN','RS','RO','RR','SC','SP','SE','TO'];
 
@@ -90,6 +91,19 @@ const LeadForm = () => {
             <li className="flex gap-3"><CheckCircle2 className="text-brand-blue shrink-0" size={20} /> Proposta feita para o tamanho do seu evento</li>
             <li className="flex gap-3"><CheckCircle2 className="text-brand-blue shrink-0" size={20} /> Atendimento direto, sem robô</li>
           </ul>
+
+          <div className="mt-8 flex items-center gap-4 rounded-2xl bg-white border border-zinc-200 p-4 shadow-sm">
+            <img src={fotoRafael} alt={SITE.nome} width={64} height={64} className="w-16 h-16 rounded-full object-cover" />
+            <div className="flex-1 min-w-0">
+              <p className="font-bold">{SITE.nome}</p>
+              <p className="text-sm text-zinc-500">{SITE.cargo}</p>
+            </div>
+            <a href={waLink} target="_blank" rel="noopener noreferrer" aria-label="Falar com o Rafael no WhatsApp"
+              onClick={() => trackEvent('whatsapp_click', { local: 'card_rafael' })}
+              className="w-11 h-11 shrink-0 rounded-full bg-[#25D366] text-white flex items-center justify-center hover:brightness-105 transition">
+              <FaWhatsapp size={22} />
+            </a>
+          </div>
         </div>
 
         <motion.div initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ duration: 0.6 }}

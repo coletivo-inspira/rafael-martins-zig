@@ -27,3 +27,4 @@ export const GA_MEASUREMENT_ID = '';
 
 // Meta Pixel (Facebook/Instagram Ads) — ex: '123456789012345'. Vazio = desligado.
 export const META_PIXEL_ID = '';
+
