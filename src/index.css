@@ -24,3 +24,16 @@ body { background: #fff; color: #0F172A; -webkit-font-smoothing: antialiased; }
     linear-gradient(90deg, rgba(255,255,255,.06) 1px, transparent 1px);
   background-size: 48px 48px;
 }
+
+/* Botão principal único em todo o site */
+.btn-primary {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+  border-radius: 9999px; background: var(--color-brand-cyan); color: var(--color-brand-navy);
+  font-weight: 600; transition: filter .2s, transform .2s, box-shadow .2s;
+  box-shadow: 0 8px 24px -10px rgba(46, 230, 245, .7);
+}
+.btn-primary:hover { filter: brightness(1.08); transform: translateY(-1px); }
+.btn-primary:disabled { opacity: .6; transform: none; }
+
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { scrollbar-width: none; }

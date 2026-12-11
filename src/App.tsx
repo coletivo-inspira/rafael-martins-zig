@@ -5,8 +5,10 @@ import Benefits from './components/Benefits';
 import HowItWorks from './components/HowItWorks';
 import LeadForm from './components/LeadForm';
 import FAQ from './components/FAQ';
+import FinalCTA from './components/FinalCTA';
 import Footer from './components/Footer';
 import WhatsAppButton from './components/WhatsAppButton';
+import MobileBar from './components/MobileBar';
 
 function App() {
   return (
@@ -19,9 +21,11 @@ function App() {
         <HowItWorks />
         <LeadForm />
         <FAQ />
+        <FinalCTA />
       </main>
       <Footer />
       <WhatsAppButton />
+      <MobileBar />
     </div>
   );
 }

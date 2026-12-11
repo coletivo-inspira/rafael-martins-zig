@@ -38,7 +38,7 @@ const Navbar = () => {
           <a
             href="#contato"
             onClick={() => trackEvent('cta_click', { local: 'navbar' })}
-            className="px-5 py-2.5 rounded-full bg-brand-cyan text-brand-navy text-sm font-semibold hover:brightness-110 transition"
+            className="btn-primary px-5 py-2.5 text-sm"
           >
             Quero uma proposta
           </a>
@@ -60,7 +60,7 @@ const Navbar = () => {
                 <a key={l.name} href={l.href} onClick={() => setOpen(false)} className="text-white/80">{l.name}</a>
               ))}
               <a href="#contato" onClick={() => { setOpen(false); trackEvent('cta_click', { local: 'menu_mobile' }); }}
-                className="text-center px-5 py-3 rounded-full bg-brand-cyan text-brand-navy font-semibold">
+                className="btn-primary px-5 py-3">
                 Quero uma proposta
               </a>
             </div>

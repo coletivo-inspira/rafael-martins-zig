@@ -3,7 +3,7 @@ import { Mail } from 'lucide-react';
 import { SITE } from '../config';
 
 const Footer = () => (
-  <footer className="bg-brand-navy text-white/60 py-12 px-6">
+  <footer className="bg-brand-navy text-white/60 pt-12 pb-28 md:pb-12 px-6">
     <div className="max-w-7xl mx-auto flex flex-col md:flex-row items-center justify-between gap-6 text-center md:text-left">
       <div>
         <p className="font-display font-bold text-white text-lg">{SITE.nome}</p>

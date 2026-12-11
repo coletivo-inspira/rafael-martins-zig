@@ -32,7 +32,7 @@ const Hero = () => (
 
         <div className="mt-9 flex flex-col sm:flex-row gap-4">
           <a href="#contato" onClick={() => trackEvent('cta_click', { local: 'hero' })}
-            className="group inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-brand-cyan text-brand-navy font-semibold hover:brightness-110 transition">
+            className="group btn-primary px-8 py-4">
             Quero falar com um especialista
             <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
           </a>
@@ -44,7 +44,7 @@ const Hero = () => (
 
       {/* Ilustração: ingresso + pulseira/consumo */}
       <motion.div initial={{ opacity: 0, x: 40 }} animate={{ opacity: 1, x: 0 }} transition={{ duration: 0.9, delay: 0.2 }}
-        className="relative h-[380px] sm:h-[420px]" aria-hidden="true">
+        className="relative hidden md:block h-[420px]" aria-hidden="true">
         <div className="absolute left-0 top-14 w-[78%] rounded-3xl bg-white text-brand-ink p-6 shadow-2xl shadow-black/40 rotate-[-4deg]">
           <div className="flex items-center justify-between">
             <span className="flex items-center gap-2 text-sm font-semibold text-brand-blue"><Ticket size={18} /> Ingresso</span>

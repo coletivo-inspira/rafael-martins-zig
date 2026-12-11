@@ -85,7 +85,7 @@ const LeadForm = () => {
           <p className="mt-5 text-lg text-zinc-600">
             Deixe seus dados e eu entro em contato para entender o seu evento e mostrar como a Zig se encaixa nele. Sem compromisso.
           </p>
-          <ul className="mt-8 space-y-3 text-zinc-700">
+          <ul className="mt-8 space-y-3 text-zinc-700 hidden sm:block">
             <li className="flex gap-3"><CheckCircle2 className="text-brand-blue shrink-0" size={20} /> Retorno rápido pelo WhatsApp ou e-mail</li>
             <li className="flex gap-3"><CheckCircle2 className="text-brand-blue shrink-0" size={20} /> Proposta feita para o tamanho do seu evento</li>
             <li className="flex gap-3"><CheckCircle2 className="text-brand-blue shrink-0" size={20} /> Atendimento direto, sem robô</li>
@@ -143,7 +143,7 @@ const LeadForm = () => {
               <div className="grid grid-cols-[1fr_110px] gap-5">
                 <div>
                   <label htmlFor="cidade" className="block text-sm font-medium mb-1.5">Cidade</label>
-                  <input id="cidade" name="cidade" required autoComplete="address-level2" placeholder="Onde você produz seus eventos" className={input} />
+                  <input id="cidade" name="cidade" required autoComplete="address-level2" placeholder="Sua cidade" className={input} />
                 </div>
                 <div>
                   <label htmlFor="uf" className="block text-sm font-medium mb-1.5">UF</label>
@@ -166,7 +166,7 @@ const LeadForm = () => {
               {status === 'erro' && <p className="text-sm text-red-600">Não consegui enviar agora. Tente de novo ou me chame no WhatsApp.</p>}
 
               <button type="submit" disabled={status === 'enviando'}
-                className="w-full inline-flex items-center justify-center gap-2 px-8 py-4 rounded-full bg-brand-blue text-white font-semibold text-lg hover:bg-brand-blue-dark disabled:opacity-60 transition">
+                className="w-full btn-primary px-8 py-4 text-lg">
                 {status === 'enviando' ? <><Loader2 className="animate-spin" size={20} /> Enviando...</> : <><Send size={18} /> Quero ser contatado</>}
               </button>
             </form>
