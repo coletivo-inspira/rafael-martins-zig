@@ -1,0 +1,168 @@
+import type { Dict } from './pt';
+
+const fr: Dict = {
+  meta: {
+    title: 'Billetterie et Cashless pour Événements | Zig avec Rafael Dias',
+    description: 'Vendez vos billets et encaissez au bar avec terminaux, bornes ou appli, le tout intégré et fonctionnant hors ligne. La solution Zig pour les organisateurs d’événements.',
+  },
+  nav: { tagline: 'Spécialiste Zig', solucoes: 'Solutions', pagamento: 'Paiements', porque: 'Pourquoi Zig', caso: 'Étude de cas', duvidas: 'FAQ', cta: 'Demander une offre', idioma: 'Langue' },
+  hero: {
+    badge: 'Pour les organisateurs d’événements',
+    title: 'Faites de votre événement un succès, ',
+    titleHighlight: 'du billet au dernier verre.',
+    text: 'Vendez vos billets en ligne et à l’entrée, encaissez au bar avec terminaux, bornes ou appli et suivez tout en temps réel. La technologie des plus grands festivals du Brésil, désormais pour votre événement.',
+    cta: 'Parler à un spécialiste',
+    cta2: 'Voir les solutions',
+    imgAlt: 'Solutions Zig : site de billetterie, tableau de bord, terminaux, borne, carte et bracelet cashless',
+  },
+  stats: {
+    items: [
+      { valor: '+13 000', label: 'événements réalisés' },
+      { valor: '+3 M', label: 'billets vendus' },
+      { valor: '+271 M', label: 'transactions traitées' },
+      { valor: '+600 000', label: 'utilisateurs de l’appli Zig' },
+    ],
+    note: '+10 ans d’expérience · +600 collaborateurs · 4 pays',
+  },
+  clients: { label: 'La technologie choisie par les plus grands événements' },
+  solutions: {
+    eyebrow: 'Solutions',
+    title: 'Tout ce dont votre événement a besoin, en quatre volets',
+    text: 'Ne choisissez que l’essentiel. Billetterie et paiements fonctionnent séparément ou ensemble, dans le même tableau de bord.',
+    optional: 'Module optionnel',
+    features: 'fonctionnalités',
+    cta: 'Je le veux pour mon événement',
+    tabs: [
+      {
+        id: 'ingressos', tab: 'Billetterie',
+        title: 'Vendez tous vos billets et facilitez l’accès',
+        text: 'Vente en ligne et à l’entrée, avec un contrôle total des accès.',
+        items: [
+          { n: 'Vente de groupe' }, { n: 'Pass multi-jours' }, { n: 'Gestion des réductions' },
+          { n: 'Contrôle du check-in' }, { n: 'Compte digital' }, { n: 'Analyse des clients' },
+          { n: 'Outils de données' }, { n: 'Intégrations marketing' }, { n: 'Gestion des promoteurs' },
+          { n: 'Places numérotées' }, { n: 'Marketplace zig.tickets' }, { n: 'Gestion des invitations' },
+        ],
+      },
+      {
+        id: 'consumo', tab: 'Paiements',
+        title: 'Expérience de consommation',
+        text: 'Un bar rapide et sans erreur, avec le moyen de paiement préféré de votre public.',
+        items: [
+          { n: 'Terminal mobile' }, { n: 'Note individuelle' }, { n: 'Impression à distance' },
+          { n: 'Acquisition intégrée' }, { n: 'Gestion des formules' }, { n: 'Gestion des promotions' },
+          { n: 'Commande mobile', o: true }, { n: 'Recharge anticipée', o: true },
+          { n: 'Beerwall', o: true }, { n: 'Plateforme de remboursement', o: true }, { n: 'Bornes en libre-service', o: true },
+        ],
+      },
+      {
+        id: 'gestao', tab: 'Gestion',
+        title: 'Simplifiez la gestion',
+        text: 'Stocks, équipes, finances et fiscalité suivis en temps réel.',
+        items: [
+          { n: 'Gestion des stocks' }, { n: 'Produits variables' }, { n: 'Tableau de bord opérationnel' },
+          { n: 'Analyse du staff' }, { n: 'Module financier', o: true }, { n: 'Module fiscal', o: true },
+          { n: 'Gestion des vendors', o: true }, { n: 'Gestion des vendeurs ambulants', o: true }, { n: 'Intégration ERP', o: true },
+        ],
+      },
+      {
+        id: 'publico', tab: 'Public',
+        title: 'Connectez-vous à votre public',
+        text: 'Découvrez qui vient à vos événements et faites-le revenir.',
+        items: [{ n: 'Appli Zig' }, { n: 'Profils clients' }, { n: 'Campagnes SMS', o: true }],
+      },
+    ],
+  },
+  payment: {
+    eyebrow: 'Consommation et paiement',
+    title: 'Votre public paie comme il le souhaite',
+    text: 'Carte de crédit, de débit et Pix avec acquisition intégrée. Combinez les formats selon la taille de l’événement.',
+    swipe: 'Faites glisser pour voir plus →',
+    items: [
+      { title: 'Terminal classique', tag: 'Ticket imprimé', text: 'Le terminal mobile vend et imprime le ticket sur-le-champ. Rapide pour le caissier, simple pour le public.' },
+      { title: 'Borne en libre-service', tag: 'Au comptoir, murale ou mobile', text: 'Le public commande seul et les files d’attente diminuent aux heures de pointe.' },
+      { title: 'Appli Zig', tag: 'QR Code, Apple Pay et Google Pay', text: 'Le client paie depuis l’appli et suit ses dépenses en temps réel, sans passer en caisse.' },
+    ],
+  },
+  why: {
+    eyebrow: 'Pourquoi Zig',
+    title: 'Pourquoi Zig est la meilleure solution pour votre événement',
+    items: [
+      { title: 'Accès facile', text: 'De la billetterie au contrôle d’accès intégré, le public entre vite et sans file.' },
+      { title: 'Anticipez les ventes', text: 'Grâce à la recharge anticipée et au cashless, vos revenus commencent avant l’ouverture des portes.' },
+      { title: 'Gestion intelligente', text: 'Billets, fréquentation, consommation et rapports en temps réel, dans un seul tableau de bord.' },
+      { title: 'Fonctionne hors ligne', text: 'La solution post-payée fonctionne 100 % hors ligne. Plus de réseau ? Les ventes continuent.' },
+      { title: 'Accompagnement de proximité', text: 'Suivi de la mise en place jusqu’au jour J, avec la formation de votre équipe.' },
+    ],
+  },
+  caseStudy: {
+    eyebrow: 'Étude de cas',
+    title: 'João Rock : le plus grand festival de musique brésilienne du pays',
+    text: 'Partenaire de Zig depuis 2016, João Rock a remplacé les jetons physiques par un bracelet cashless devenu billet, pass d’accès et monnaie officielle du festival.',
+    stats: [
+      { valor: '+41 %', label: 'de panier moyen entre 2019 et 2023' },
+      { valor: '1 200', label: 'terminaux de paiement' },
+      { valor: '400', label: 'vendeurs ambulants' },
+      { valor: '25', label: 'partenaires de restauration' },
+    ],
+    source: 'Données de l’étude de cas João Rock 2023 publiée par Zig.',
+  },
+  how: {
+    eyebrow: 'Comment ça marche',
+    title: 'Du premier contact à l’événement en marche',
+    steps: [
+      { title: 'Parlez-nous de votre événement', text: 'Remplissez le formulaire. Moins d’une minute.' },
+      { title: 'Échange avec Rafael', text: 'Nous analysons votre public, votre format et votre structure.' },
+      { title: 'Offre sur mesure', text: 'La bonne combinaison billetterie et paiements.' },
+      { title: 'Événement en marche', text: 'Mise en place, formation et support le jour J.' },
+    ],
+  },
+  form: {
+    eyebrow: 'Contactez-moi',
+    title: 'On prépare ensemble votre prochain événement ?',
+    text: 'Laissez vos coordonnées et je vous recontacte pour comprendre votre événement et vous montrer comment Zig s’y intègre. Sans engagement.',
+    bullets: ['Réponse rapide par WhatsApp ou e-mail', 'Une offre adaptée à la taille de votre événement', 'Un vrai interlocuteur, pas un robot'],
+    role: 'Spécialiste Zig pour les organisateurs d’événements',
+    name: 'Nom complet', namePh: 'Votre nom',
+    email: 'E-mail', emailPh: 'vous@email.com',
+    phone: 'Téléphone / WhatsApp', phonePh: '+00 0 00 00 00 00',
+    interest: 'Quel système vous intéresse ?',
+    interests: ['Billetterie', 'Consommation / paiements', 'Les deux'],
+    city: 'Ville', cityPh: 'Votre ville',
+    region: 'Pays', regionPh: 'Votre pays',
+    consent: 'J’accepte d’être contacté par WhatsApp, téléphone ou e-mail au sujet des solutions Zig. Mes données ne seront pas partagées avec des tiers.',
+    submit: 'Être recontacté', sending: 'Envoi...',
+    errInterest: 'Choisissez le système qui vous intéresse.',
+    errPhone: 'Vérifiez le numéro avec l’indicatif du pays.',
+    errSend: 'Envoi impossible pour le moment. Réessayez ou écrivez-moi sur WhatsApp.',
+    okTitle: 'Coordonnées reçues !',
+    okText: 'Je vous contacte très vite. Pour échanger tout de suite, écrivez-moi sur WhatsApp :',
+    okWa: 'Écrire sur WhatsApp',
+    again: 'Envoyer une autre demande',
+  },
+  faq: {
+    eyebrow: 'Questions fréquentes',
+    title: 'Les questions des organisateurs',
+    items: [
+      { q: 'Pour quels types d’événements Zig est-il fait ?', a: 'Soirées, concerts, festivals, rodéos, remises de diplômes, événements d’entreprise et sportifs, des plus petits aux plus grands. L’opération est conçue selon votre public et votre site.' },
+      { q: 'Puis-je choisir seulement la billetterie ou seulement les paiements ?', a: 'Oui. Les systèmes fonctionnent séparément, mais le plus grand avantage vient de leur utilisation conjointe dans un seul tableau de bord.' },
+      { q: 'Et si internet tombe le jour de l’événement ?', a: 'La solution de paiement post-payée fonctionne 100 % hors ligne : le bar continue de vendre même sans réseau.' },
+      { q: 'Quels moyens de paiement le public peut-il utiliser ?', a: 'Carte de crédit, de débit et Pix, avec acquisition intégrée. Le public achète au terminal avec ticket imprimé, à la borne en libre-service ou directement dans l’appli Zig.' },
+      { q: 'Combien de terminaux me faudra-t-il ?', a: 'Cela dépend de la fréquentation, de la durée et du type d’événement. Décrivez votre événement dans le formulaire et je dimensionne l’opération avec vous.' },
+      { q: 'Combien ça coûte ?', a: 'Cela dépend du format et de la taille de l’événement. Remplissez le formulaire et je prépare une offre adaptée.' },
+    ],
+  },
+  final: {
+    title: 'Encore des questions ? Parlez-moi directement.',
+    text: 'Décrivez-moi votre événement et je vous montre comment Zig gère billetterie et paiements de bout en bout.',
+    cta: 'Demander une offre',
+    wa: 'Écrire sur WhatsApp',
+  },
+  footer: {
+    role: 'Spécialiste Zig pour les organisateurs d’événements',
+    disclaimer: 'Zig, Zig Tickets et ZigPay sont des marques de Zig. Les marques clientes sont affichées comme références d’utilisation de la technologie Zig.',
+  },
+  whatsapp: 'Bonjour Rafael ! Je viens du site et j’aimerais en savoir plus sur Zig pour mon événement.',
+};
+
+export default fr;

@@ -5,14 +5,13 @@
 export const SITE = {
   // Nome que aparece no site
   nome: 'Rafael Dias',
-  cargo: 'Consultor Zig para produtores de eventos',
 
   // URL final do site (usado em SEO / compartilhamento). Troque quando tiver o domínio.
   url: 'https://www.SEU-DOMINIO.com.br',
 
   // WhatsApp com DDI + DDD, só números. Ex: 5511999998888
   whatsapp: '5531988436301',
-  whatsappMensagem: 'Olá Rafael! Vim pelo site e quero saber mais sobre o sistema da Zig para o meu evento.',
+  // A mensagem automática do WhatsApp e todos os textos do site ficam em src/i18n/ (pt, en, es, fr)
 
   email: 'rafael.dias@zig.fun',
   instagram: '', // ex: https://www.instagram.com/seuperfil/

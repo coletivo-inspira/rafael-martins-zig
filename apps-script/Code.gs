@@ -5,7 +5,7 @@
 const EMAIL_AVISO = 'rafael.dias@zig.fun'; // quem recebe o aviso de novo lead
 const ABA = 'Leads';
 
-const COLUNAS = ['data', 'nome', 'email', 'telefone', 'interesse', 'cidade', 'uf',
+const COLUNAS = ['data', 'nome', 'email', 'telefone', 'interesse', 'cidade', 'uf', 'idioma',
   'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid', 'fbclid', 'referrer', 'landing', 'status'];
 
 function doPost(e) {

@@ -1,39 +1,55 @@
 @import "tailwindcss";
 
+/* Paleta baseada no zig.fun */
 @theme {
-  --color-brand-blue: #0B4BE0;
-  --color-brand-blue-dark: #0633A8;
-  --color-brand-navy: #050E2B;
-  --color-brand-cyan: #2EE6F5;
-  --color-brand-ink: #0F172A;
-  --color-brand-soft: #F3F6FD;
+  --color-brand-blue: #0050C3;      /* azul Zig (topo, títulos, botões secundários) */
+  --color-brand-blue-dark: #002D8C; /* azul profundo */
+  --color-brand-navy: #00145F;      /* azul-marinho (rodapé, números) */
+  --color-brand-cyan: #00F0FA;      /* ciano Zig (botão principal) */
+  --color-brand-cyan-ink: #004B78;  /* texto sobre o ciano */
+  --color-brand-sky: #E6F0FF;       /* azul bem claro (selos, fundos) */
+  --color-brand-soft: #F6F6FB;      /* cinza-claro das seções */
+  --color-brand-line: #E0E0EB;      /* bordas */
+  --color-brand-ink: #1E2235;       /* texto principal */
 
-  --font-inter: 'Inter', sans-serif;
-  --font-display: 'Plus Jakarta Sans', 'Inter', sans-serif;
+  --font-inter: 'Figtree', 'Inter', system-ui, sans-serif;
+  --font-display: 'Figtree', 'Inter', system-ui, sans-serif;
 }
 
-h1, h2, h3, h4 { font-family: var(--font-display); }
+h1, h2, h3, h4 { font-family: var(--font-display); letter-spacing: -0.02em; }
 
-html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+body { background: #fff; color: var(--color-brand-ink); -webkit-font-smoothing: antialiased; }
 
-body { background: #fff; color: #0F172A; -webkit-font-smoothing: antialiased; }
-
-.grid-bg {
-  background-image:
-    linear-gradient(rgba(255,255,255,.06) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(255,255,255,.06) 1px, transparent 1px);
-  background-size: 48px 48px;
-}
-
-/* Botão principal único em todo o site */
+/* Botão principal (ciano Zig) */
 .btn-primary {
   display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
-  border-radius: 9999px; background: var(--color-brand-cyan); color: var(--color-brand-navy);
-  font-weight: 600; transition: filter .2s, transform .2s, box-shadow .2s;
-  box-shadow: 0 8px 24px -10px rgba(46, 230, 245, .7);
+  border-radius: 12px; background: var(--color-brand-cyan); color: var(--color-brand-cyan-ink);
+  font-weight: 700; transition: background .2s, transform .2s, box-shadow .2s;
 }
-.btn-primary:hover { filter: brightness(1.08); transform: translateY(-1px); }
-.btn-primary:disabled { opacity: .6; transform: none; }
+.btn-primary:hover { background: #3FF6FF; transform: translateY(-1px); box-shadow: 0 10px 24px -12px rgba(0, 120, 160, .55); }
+.btn-primary:disabled { opacity: .6; transform: none; box-shadow: none; }
+
+/* Botão secundário (azul Zig) */
+.btn-secondary {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+  border-radius: 12px; background: var(--color-brand-blue); color: #fff; font-weight: 700;
+  transition: background .2s, transform .2s;
+}
+.btn-secondary:hover { background: var(--color-brand-blue-dark); transform: translateY(-1px); }
+
+/* Título de seção pequeno, acima do título principal */
+.eyebrow {
+  display: inline-flex; align-items: center; gap: .5rem;
+  font-size: .8rem; font-weight: 700; text-transform: uppercase; letter-spacing: .14em; color: var(--color-brand-blue);
+}
+.eyebrow::before { content: ''; width: 18px; height: 2px; border-radius: 2px; background: var(--color-brand-cyan); }
+
+/* Faixa de logos que rola sozinha */
+@keyframes marquee { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+.marquee { animation: marquee 40s linear infinite; }
+.marquee:hover { animation-play-state: paused; }
+@media (prefers-reduced-motion: reduce) { .marquee { animation: none; } }
 
 .no-scrollbar::-webkit-scrollbar { display: none; }
 .no-scrollbar { scrollbar-width: none; }

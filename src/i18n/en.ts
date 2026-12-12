@@ -1,0 +1,168 @@
+import type { Dict } from './pt';
+
+const en: Dict = {
+  meta: {
+    title: 'Ticketing and Cashless System for Events | Zig with Rafael Dias',
+    description: 'Sell tickets and get paid at the bar with POS terminals, kiosks or app, all integrated and working offline. Zig solution for event producers.',
+  },
+  nav: { tagline: 'Zig Specialist', solucoes: 'Solutions', pagamento: 'Payments', porque: 'Why Zig', caso: 'Case', duvidas: 'FAQ', cta: 'Get a proposal', idioma: 'Language' },
+  hero: {
+    badge: 'For event producers',
+    title: 'Make your event a success, ',
+    titleHighlight: 'from the ticket to the last drink.',
+    text: 'Sell tickets online and at the gate, get paid at the bar with POS terminals, kiosks or app, and track everything in real time. The technology behind the biggest festivals in Brazil, now at your event.',
+    cta: 'Talk to a specialist',
+    cta2: 'See the solutions',
+    imgAlt: 'Zig solutions: ticketing site, data dashboard, POS terminals, kiosk, cashless card and wristband',
+  },
+  stats: {
+    items: [
+      { valor: '13k+', label: 'events delivered' },
+      { valor: '3M+', label: 'tickets sold' },
+      { valor: '271M+', label: 'transactions processed' },
+      { valor: '600k+', label: 'Zig app users' },
+    ],
+    note: '10+ years in the market · 600+ employees · 4 countries',
+  },
+  clients: { label: 'The technology trusted by the biggest events' },
+  solutions: {
+    eyebrow: 'Solutions',
+    title: 'Everything your event needs, in four areas',
+    text: 'Pick only what makes sense. Ticketing and payments work separately or together, in the same dashboard.',
+    optional: 'Optional module',
+    features: 'features',
+    cta: 'I want this for my event',
+    tabs: [
+      {
+        id: 'ingressos', tab: 'Ticketing',
+        title: 'Sell out your tickets and make entry easy',
+        text: 'Sell online and at the gate, with full control of who gets in.',
+        items: [
+          { n: 'Group sales' }, { n: 'Multi-day passes' }, { n: 'Discount management' },
+          { n: 'Check-in control' }, { n: 'Digital account' }, { n: 'Customer analytics' },
+          { n: 'Data tools' }, { n: 'Marketing integrations' }, { n: 'Promoter management' },
+          { n: 'Reserved seating' }, { n: 'zig.tickets marketplace' }, { n: 'Guest list management' },
+        ],
+      },
+      {
+        id: 'consumo', tab: 'Payments',
+        title: 'Food & beverage experience',
+        text: 'A fast, error-free bar, with the payment method your audience prefers.',
+        items: [
+          { n: 'Mobile POS' }, { n: 'Individual tabs' }, { n: 'Remote printing' },
+          { n: 'Integrated acquiring' }, { n: 'Bundle management' }, { n: 'Promotion management' },
+          { n: 'Mobile self-service', o: true }, { n: 'Pre-event top-ups', o: true },
+          { n: 'Beerwall', o: true }, { n: 'Refund platform', o: true }, { n: 'Self-service kiosks', o: true },
+        ],
+      },
+      {
+        id: 'gestao', tab: 'Management',
+        title: 'Simplify your operation',
+        text: 'Inventory, staff, finance and tax tracked in real time.',
+        items: [
+          { n: 'Inventory management' }, { n: 'Variable products' }, { n: 'Operations dashboard' },
+          { n: 'Staff analytics' }, { n: 'Finance module', o: true }, { n: 'Tax module', o: true },
+          { n: 'Vendor management', o: true }, { n: 'Street vendor management', o: true }, { n: 'ERP integration', o: true },
+        ],
+      },
+      {
+        id: 'publico', tab: 'Audience',
+        title: 'Connect with your audience',
+        text: 'Get to know who attends your events and bring them back.',
+        items: [{ n: 'Zig app' }, { n: 'Customer profiles' }, { n: 'SMS campaigns', o: true }],
+      },
+    ],
+  },
+  payment: {
+    eyebrow: 'Food & beverage payments',
+    title: 'Your audience pays the way they like',
+    text: 'Credit, debit and Pix with integrated acquiring. Mix formats according to the size of your event.',
+    swipe: 'Swipe to see more →',
+    items: [
+      { title: 'Classic POS terminal', tag: 'Printed vouchers', text: 'The mobile POS sells and prints the voucher on the spot. Fast for staff, simple for guests.' },
+      { title: 'Self-service kiosk', tag: 'Countertop, wall or mobile', text: 'Guests order on their own, taking the pressure off the lines at peak time.' },
+      { title: 'Zig app', tag: 'QR Code, Apple Pay and Google Pay', text: 'Guests pay straight from the app and follow their spending in real time, no cashier needed.' },
+    ],
+  },
+  why: {
+    eyebrow: 'Why Zig',
+    title: 'Why Zig is the best solution for your event',
+    items: [
+      { title: 'Easy entry', text: 'From box office to integrated access control, your audience gets in fast with no lines.' },
+      { title: 'Sell in advance', text: 'With pre-event top-ups and cashless, revenue starts before the gates even open.' },
+      { title: 'Smart management', text: 'Tickets, attendance, sales and reports in real time, in a single dashboard.' },
+      { title: 'Works offline', text: 'The post-paid solution runs 100% offline. Signal dropped? Sales keep going.' },
+      { title: 'Hands-on support', text: 'From setup to event day, including training for your team.' },
+    ],
+  },
+  caseStudy: {
+    eyebrow: 'Success story',
+    title: 'João Rock: Brazil’s largest Brazilian music festival',
+    text: 'A Zig partner since 2016, João Rock replaced physical tokens with a cashless wristband that became the festival’s ticket, access pass and official currency.',
+    stats: [
+      { valor: '+41%', label: 'average spend from 2019 to 2023' },
+      { valor: '1,200', label: 'payment terminals' },
+      { valor: '400', label: 'street vendors' },
+      { valor: '25', label: 'food partners' },
+    ],
+    source: 'Data from the João Rock 2023 case study published by Zig.',
+  },
+  how: {
+    eyebrow: 'How it works',
+    title: 'From first contact to a running event',
+    steps: [
+      { title: 'Tell us about your event', text: 'Fill in the form. It takes less than a minute.' },
+      { title: 'Talk to Rafael', text: 'We get to know your audience, format and setup.' },
+      { title: 'Tailored proposal', text: 'The right mix of ticketing and payments.' },
+      { title: 'Event up and running', text: 'Setup, training and on-site support.' },
+    ],
+  },
+  form: {
+    eyebrow: 'Get in touch',
+    title: 'Shall we plan the operation of your next event?',
+    text: 'Leave your details and I’ll reach out to understand your event and show you how Zig fits in. No commitment.',
+    bullets: ['Quick reply via WhatsApp or email', 'A proposal sized to your event', 'Talk to a real person'],
+    role: 'Zig specialist for event producers',
+    name: 'Full name', namePh: 'Your name',
+    email: 'Email', emailPh: 'you@email.com',
+    phone: 'Phone / WhatsApp', phonePh: '+00 000 000 0000',
+    interest: 'Which system are you interested in?',
+    interests: ['Ticketing', 'Food & beverage payments', 'Both'],
+    city: 'City', cityPh: 'Your city',
+    region: 'Country', regionPh: 'Your country',
+    consent: 'I agree to be contacted via WhatsApp, phone or email about Zig solutions. My data will not be shared with third parties.',
+    submit: 'Contact me', sending: 'Sending...',
+    errInterest: 'Choose which system you are interested in.',
+    errPhone: 'Please check your phone number, including country code.',
+    errSend: 'Couldn’t send right now. Please try again or message me on WhatsApp.',
+    okTitle: 'Got your details!',
+    okText: 'I’ll get in touch soon. If you’d rather talk now, message me on WhatsApp:',
+    okWa: 'Message on WhatsApp',
+    again: 'Send another request',
+  },
+  faq: {
+    eyebrow: 'FAQ',
+    title: 'Questions from event producers',
+    items: [
+      { q: 'What kind of events is Zig for?', a: 'Parties, concerts, festivals, rodeos, graduations, corporate and sports events, from small to huge. The operation is designed around your audience and venue.' },
+      { q: 'Can I hire only ticketing or only payments?', a: 'Yes. The systems work separately, but the biggest gains come when you use both and track everything in one dashboard.' },
+      { q: 'What if the internet goes down on event day?', a: 'The post-paid payment solution runs 100% offline, so the bar keeps selling even with no signal.' },
+      { q: 'Which payment methods can guests use?', a: 'Credit, debit and Pix, with integrated acquiring. Guests can buy at a POS with printed vouchers, at a self-service kiosk or straight from the Zig app.' },
+      { q: 'How many POS terminals will I need?', a: 'It depends on attendance, duration and type of event. Tell me about your event through the form and I’ll size the operation with you.' },
+      { q: 'How much does it cost?', a: 'It depends on the format and size of your event. Fill in the form and I’ll put together a proposal for you.' },
+    ],
+  },
+  final: {
+    title: 'Still have questions? Talk to me directly.',
+    text: 'Tell me about your event and I’ll show you how Zig handles ticketing and payments end to end.',
+    cta: 'Get a proposal',
+    wa: 'Message on WhatsApp',
+  },
+  footer: {
+    role: 'Zig specialist for event producers',
+    disclaimer: 'Zig, Zig Tickets and ZigPay are trademarks of Zig. Client brands shown as references of Zig technology in use.',
+  },
+  whatsapp: 'Hi Rafael! I found you through the website and would like to know more about Zig for my event.',
+};
+
+export default en;
