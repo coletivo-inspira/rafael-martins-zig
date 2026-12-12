@@ -41,14 +41,14 @@ const Solutions = () => {
                       ? 'bg-brand-blue text-white shadow-xl shadow-brand-blue/25 lg:translate-x-2'
                       : 'bg-white text-brand-ink ring-1 ring-brand-line hover:ring-brand-blue/40 hover:-translate-y-0.5 lg:hover:translate-y-0 lg:hover:translate-x-1'
                   }`}>
-                  <div className="flex items-center gap-3">
-                    <span className={`w-11 h-11 shrink-0 rounded-xl flex items-center justify-center transition ${
+                  <div className="flex flex-col items-start lg:flex-row lg:items-center gap-2.5 lg:gap-3">
+                    <span className={`w-10 h-10 lg:w-11 lg:h-11 shrink-0 rounded-xl flex items-center justify-center transition ${
                       on ? 'bg-white/15 text-brand-cyan' : 'bg-brand-sky text-brand-blue group-hover:bg-brand-blue group-hover:text-white'
                     }`}>
                       <Icon size={21} />
                     </span>
-                    <div className="min-w-0 flex-1">
-                      <p className="font-bold text-[15px] lg:text-base leading-tight">{x.tab}</p>
+                    <div className="min-w-0 flex-1 w-full">
+                      <p className="font-bold text-[15px] lg:text-base leading-tight break-words">{x.tab}</p>
                       <p className={`mt-0.5 text-xs lg:text-sm ${on ? 'text-white/75' : 'text-zinc-500'}`}>{x.items.length} {s.features}</p>
                     </div>
                     <ChevronRight size={18} className={`hidden lg:block shrink-0 transition ${on ? 'text-brand-cyan translate-x-0.5' : 'text-zinc-300 group-hover:text-brand-blue'}`} />

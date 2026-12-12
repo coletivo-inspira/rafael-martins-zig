@@ -180,8 +180,8 @@ const LeadForm = () => {
 
               <input type="text" name="empresa_site" tabIndex={-1} autoComplete="off" className="hidden" aria-hidden="true" />
 
-              <label className="flex gap-3 text-sm text-zinc-600">
-                <input type="checkbox" required className="mt-1 accent-brand-blue" />
+              <label className="flex gap-3 text-sm text-zinc-600 cursor-pointer">
+                <input type="checkbox" required className="mt-0.5 w-5 h-5 shrink-0 accent-brand-blue" />
                 <span>{f.consent}</span>
               </label>
 

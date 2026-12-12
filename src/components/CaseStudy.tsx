@@ -26,11 +26,11 @@ const CaseStudy = () => {
                 <p className="font-display font-extrabold text-6xl md:text-7xl text-brand-blue tracking-tight">{destaque.valor}</p>
                 <p className="mt-1 text-zinc-600 font-medium">{destaque.label}</p>
               </div>
-              <div className="mt-3 grid grid-cols-3 gap-3">
+              <div className="mt-3 grid grid-cols-1 min-[440px]:grid-cols-3 gap-2 sm:gap-3">
                 {resto.map((s) => (
-                  <div key={s.label} className="rounded-2xl bg-white/10 ring-1 ring-white/15 p-4">
-                    <p className="font-display font-extrabold text-2xl md:text-3xl">{s.valor}</p>
-                    <p className="mt-1 text-xs md:text-sm text-white/70 leading-snug">{s.label}</p>
+                  <div key={s.label} className="flex items-baseline gap-3 min-[440px]:block rounded-2xl bg-white/10 ring-1 ring-white/15 px-4 py-3 sm:p-4">
+                    <p className="shrink-0 font-display font-extrabold text-2xl md:text-3xl">{s.valor}</p>
+                    <p className="min-[440px]:mt-1 text-sm min-[440px]:text-xs md:text-sm text-white/70 leading-snug">{s.label}</p>
                   </div>
                 ))}
               </div>

@@ -41,7 +41,7 @@ const Hero = () => {
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-y-8 gap-x-6">
             {t.stats.items.map((s) => (
               <div key={s.label} className="lg:border-l lg:first:border-l-0 border-brand-line lg:pl-8 lg:first:pl-0">
-                <p className="font-display font-extrabold text-4xl md:text-5xl text-brand-blue tracking-tight">{s.valor}</p>
+                <p className="font-display font-extrabold text-[2rem] min-[380px]:text-4xl md:text-5xl text-brand-blue tracking-tight whitespace-nowrap">{s.valor}</p>
                 <p className="mt-1 text-zinc-600">{s.label}</p>
               </div>
             ))}
